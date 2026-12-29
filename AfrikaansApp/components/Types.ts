@@ -16,5 +16,5 @@ export type Category = {
 export type RootStackParamList = {
     Home: undefined;
     Flashcards: { categoryId: string };
-    Quiz: { categoryId: string };
+    Quiz: { categoryId: string }
 };
